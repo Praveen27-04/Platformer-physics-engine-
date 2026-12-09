@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixel Jump 2.0</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-container">
+    <header class="topbar">
+      <div class="brand">⚔ PIXEL JUMP <span>2.0</span></div>
+      <button id="soundBtn">🔊 SOUND</button>
+    </header>
+
+    <section class="hud">
+      <div>❤️ <span id="lives">3</span></div>
+      <div>🪙 <span id="score">0</span></div>
+      <div>🌍 LEVEL <span id="level">1</span></div>
+      <div id="status">READY</div>
+    </section>
+
+    <div class="canvas-wrap">
+      <canvas id="gameCanvas" width="900" height="500"></canvas>
+
+      <div id="overlay" class="overlay">
+        <div class="menu-card">
+          <div class="logo">⚔</div>
+          <h1 id="overlayTitle">PIXEL JUMP</h1>
+          <p id="overlayText">Explore. Jump. Collect. Survive.</p>
+          <button id="startBtn" class="primary-btn">START ADVENTURE</button>
+          <p class="small">Use the buttons below to play</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <div class="movement">
+        <button id="leftBtn" class="control-btn">◀</button>
+        <button id="rightBtn" class="control-btn">▶</button>
+      </div>
+      <button id="jumpBtn" class="jump-btn">JUMP ⬆</button>
+    </div>
+
+    <div class="game-actions">
+      <button id="pauseBtn">Ⅱ PAUSE</button>
+      <button id="restartBtn">↻ RESTART</button>
+    </div>
+
+    <footer>
+      <p>PIXEL JUMP 2.0 • 3 ADVENTURE LEVELS</p>
+      <p>Arrow keys / A-D / Space also supported</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

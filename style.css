@@ -1,0 +1,214 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: #090d1b;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 14px;
+}
+
+.game-container {
+  width: 100%;
+  max-width: 950px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 4px;
+}
+
+.brand {
+  font-size: 21px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.brand span {
+  color: #facc15;
+}
+
+button {
+  border: 0;
+  cursor: pointer;
+  color: white;
+  font-weight: bold;
+  touch-action: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#soundBtn,
+.game-actions button {
+  background: #26334f;
+  border: 1px solid #435477;
+  padding: 10px 14px;
+  border-radius: 9px;
+}
+
+.hud {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  background: #17223b;
+  padding: 13px;
+  border-radius: 12px 12px 0 0;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+#status {
+  color: #4ade80;
+}
+
+.canvas-wrap {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  background: #111827;
+  border: 2px solid #34476b;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  image-rendering: pixelated;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(5, 10, 25, 0.83);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+}
+
+.menu-card {
+  width: 100%;
+  max-width: 390px;
+  text-align: center;
+  background: #17233d;
+  border: 2px solid #52678e;
+  border-radius: 20px;
+  padding: 28px 18px;
+  box-shadow: 0 12px 40px #0008;
+}
+
+.logo {
+  font-size: 45px;
+  margin-bottom: 8px;
+  color: #facc15;
+}
+
+.menu-card h1 {
+  font-size: 30px;
+  letter-spacing: 2px;
+  color: #facc15;
+  margin-bottom: 12px;
+}
+
+.menu-card p {
+  color: #cbd5e1;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.primary-btn {
+  width: 100%;
+  padding: 15px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #f59e0b, #ea580c);
+  font-size: 16px;
+}
+
+.menu-card .small {
+  font-size: 11px;
+  margin: 14px 0 0;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 17px 8px;
+}
+
+.movement {
+  display: flex;
+  gap: 12px;
+}
+
+.control-btn,
+.jump-btn {
+  width: 68px;
+  height: 60px;
+  border-radius: 15px;
+  font-size: 25px;
+  background: #243552;
+  border: 2px solid #4a638a;
+  box-shadow: 0 5px 0 #101a2e;
+}
+
+.jump-btn {
+  width: 115px;
+  background: #b45309;
+  border-color: #fbbf24;
+  font-size: 16px;
+}
+
+.control-btn:active,
+.jump-btn:active {
+  transform: translateY(3px);
+  box-shadow: none;
+}
+
+.game-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+footer {
+  text-align: center;
+  padding: 18px 5px;
+  color: #94a3b8;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+@media (max-width: 500px) {
+  body {
+    padding: 7px;
+  }
+
+  .brand {
+    font-size: 17px;
+  }
+
+  .hud {
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  .control-btn {
+    width: 60px;
+    height: 55px;
+  }
+
+  .jump-btn {
+    width: 100px;
+    height: 55px;
+  }
+}
